@@ -1,5 +1,7 @@
 # FL-Studio-Trial-Project-Opener
 
+DISCORD: https://discord.gg/tchc7vfqUH
+
 FL Studio in trial mode saves your project and then refuses to reopen it (trial). This launcher fixes that.
 
 It spawns FL Studio under Frida and flips one byte in FLEngine_x64.dll in memory,
@@ -72,3 +74,5 @@ The in-memory route avoids that entirely because the file on disk stays original
 
 `launch.log` is written next to the scripts and appended every run. Include it if you
 open an issue. It records the guard verdict, the build hash, and the patch bytes
+
+### See `ADDING-A-BUILD.md` if you want to find a correct patch for your FL studio version
