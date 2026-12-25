@@ -66,6 +66,7 @@ The in-memory route avoids that entirely because the file on disk stays original
 - 32-bit `FL.exe` is not patched. Projects needing it stay blocked.
 - The title bar and project label still say `(Trial)`. That's just cosmetic.
 - Only 64-bit FL Studio 2026 is targeted. Other versions will/should abort.
+- Unofficial. FL Studio is a trademark of Image-Line. Their EULA prohibits reverse engineering. In the EU the statutory decompilation right (Software Directive2009/24/EC, Art. 6) is why this is basically fine.
 
 ## Logs
 
