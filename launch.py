@@ -145,7 +145,6 @@ def main():
     expected_bytes, raw_expected_bytes = parse_expected_bytes(table_expected_bytes)
     bytes_config_ok = expected_bytes is not None and len(expected_bytes) == 2
     if not bytes_config_ok:
-        # Configure a deliberately impossible pair so the hook's byte guard fails.
         expected_bytes = bytes([0x00, 0x00])
 
     rva_text = f"0x{patch_rva:X}" if patch_rva is not None else None
